@@ -1,16 +1,35 @@
-## Hi there 👋
+# Lincoln Huls
 
-<!--
-**lincolnhuls/lincolnhuls** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Hello!
 
-Here are some ideas to get you started:
+I'm Lincoln Huls, a Computer Science major from Brigham Young University - Idaho! I love learning about all things programming and have recently especially loved 
+working with Python and the Django framework to create web apps! I have many repos created at this point, so please look around!
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About Me
+
+- I'm currently learning machine learning and elixir, specifically the ASH framework. I also have quite a few sub-projects I am working on in which I am learning about 3d modeling and database management
+- My goals are to learn something new in industry everyday to improve my efficency and ability to create new things
+
+## Projects
+
+- My current biggest projects are first, my Spotify Wrapped web app that I created using Django. If you would like to see it in action contact me and I can add you to the API list, Spotify doesn't give full access to their API for such a small project
+- Second is my current senior project. During my time at Brigham Young University - Idaho I took several courses on Biblical Hebrew. Biblical Hebrew differs from modern Hebrew in a few ways, and after my courses I wasn't able to find a tool to stay up on my skills how I would like to. I am currently working to create a web app that will have the same feel as the popular Duolingo language learning app to teach the basics of Biblical Hebrew to all who desire to get a foot in the door! 
+
+## Technologies and Tools
+
+- Proficient in: <Python, C++, C#, Django, MQTT, Arduino IDE>
+- Skills: <Autodesk Fusion>
+
+## Github Contributions
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
+![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME)
+![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers)
+
+
+## Get in Contact
+
+- Here is my [LinkedIn](linkedin.com/in/lincoln-huls-906a023a0) profile
+
+Feel free to explore my repositories and don't hesitate to reach out.
