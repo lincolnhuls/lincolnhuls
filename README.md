@@ -17,8 +17,8 @@ working with Python and the Django framework to create web apps! I have many rep
 
 ## Technologies and Tools
 
-- Proficient in: <Python, C++, C#, Django, MQTT, Arduino IDE>
-- Skills: <Autodesk Fusion>
+- Proficient in: Python, C++, C#, Django, MQTT, Arduino IDE
+- Skills: Autodesk Fusion
 
 ## Github Contributions
 
