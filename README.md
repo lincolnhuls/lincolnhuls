@@ -22,10 +22,10 @@ working with Python and the Django framework to create web apps! I have many rep
 
 ## Github Contributions
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=YOUR_USERNAME&show_icons=true)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_USERNAME&layout=compact)
-![GitHub Streak](https://streak-stats.demolab.com?user=YOUR_USERNAME)
-![Followers](https://img.shields.io/github/followers/YOUR_USERNAME?label=Followers)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=lincolnhuls&show_icons=true)
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=lincolnhuls&layout=compact)
+![GitHub Streak](https://streak-stats.demolab.com?user=lincolnhuls)
+![Followers](https://img.shields.io/github/followers/lincolnhuls?label=Followers)
 
 
 ## Get in Contact
