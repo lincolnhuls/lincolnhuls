@@ -7,7 +7,7 @@ working with Python and the Django framework to create web apps! I have many rep
 
 ## About Me
 
-- I'm currently learning machine learning and elixir, specifically the ASH framework. I also have quite a few sub-projects I am working on in which I am learning about 3d modeling and database management
+- I'm currently learning machine learning and elixir, specifically working on pull requests for the ASH framework. I also have quite a few sub-projects I am working on in which I am learning about 3d modeling and database management
 - My goals are to learn something new in industry everyday to improve my efficency and ability to create new things
 
 ## Projects
