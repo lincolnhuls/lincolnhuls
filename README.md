@@ -2,7 +2,7 @@
 
 Hello!
 
-I'm Lincoln Huls, a Computer Science major from Brigham Young University - Idaho! I love learning about all things programming and have recently especially loved 
+I'm Lincoln Huls, a Computer Science graduate from Brigham Young University - Idaho! I love learning about all things programming and have recently especially loved 
 working with Python and the Django framework to create web apps! I have many repos created at this point, so please look around!
 
 ## About Me
@@ -13,11 +13,11 @@ working with Python and the Django framework to create web apps! I have many rep
 ## Projects
 
 - My current biggest projects are first, my Spotify Wrapped web app that I created using Django. If you would like to see it in action contact me and I can add you to the API list, Spotify doesn't give full access to their API for such a small project
-- Second is my current senior project. During my time at Brigham Young University - Idaho I took several courses on Biblical Hebrew. Biblical Hebrew differs from modern Hebrew in a few ways, and after my courses I wasn't able to find a tool to stay up on my skills how I would like to. I am currently working to create a web app that will have the same feel as the popular Duolingo language learning app to teach the basics of Biblical Hebrew to all who desire to get a foot in the door! 
+- Second is my Biblical Hebrew Learning Web App. During my time at Brigham Young University - Idaho I took several courses on Biblical Hebrew. Biblical Hebrew differs from modern Hebrew in a few ways, and after my courses I wasn't able to find a tool to stay up on my skills how I would like to. The app is currently live and strives to provide instruction in learning Biblical Hebrew, getting users to a point in their knowledge they can start translating the original text on their own! 
 
 ## Technologies and Tools
 
-- Proficient in: Python, C++, C#, Django, MQTT, Arduino IDE
+- Proficient in: Python, C++, C#, Django, MQTT, Arduino IDE, JavaScript, React, Expo
 - Skills: Autodesk Fusion
 
 ## Github Contributions
